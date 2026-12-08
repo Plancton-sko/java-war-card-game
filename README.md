@@ -60,7 +60,3 @@ java-war-card-game/
 ## Project Status
 
 This is a small educational project developed while learning Java. Its main purpose is to explore programming fundamentals through a practical example rather than to provide a production-ready card game.
-
-## License
-
-No license file is currently included in the repository. Unless a license is added, the project should be treated as having no explicit open-source reuse license.
